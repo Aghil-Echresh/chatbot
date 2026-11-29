@@ -69,3 +69,10 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+
+---
+
+## Project overview page
+
+A responsive HTML project overview is available in [project.html](./project.html). This file is separate from the original application and source code.
